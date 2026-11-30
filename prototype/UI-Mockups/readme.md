@@ -10,12 +10,12 @@ Components: UI, including Login page, home page, chat page.
 
 ### Login Screen
 
-![Login Webpage](UI-Mockups/UI%20Prototype-Log%20In%20Page.drawio.svg)
+![Login Webpage](UI%20Prototype-Log%20In%20Page.drawio.svg)
 
 ### Home Page
 
-![Home Webpage](UI-Mockups/UI%20Prototype-Copy%20of%20Home%20Page.drawio.svg)
+![Home Webpage](UI%20Prototype-Copy%20of%20Home%20Page.drawio.svg)
 
 ### Chat Page
 
-![Chat Webpage](UI-Mockups/UI%20Prototype-Chat%20Page.drawio.svg)
+![Chat Webpage](UI%20Prototype-Chat%20Page.drawio.svg)

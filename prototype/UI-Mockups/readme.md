@@ -1,4 +1,4 @@
-# UI Prototype {#ui-prototype)
+# UI Prototype
 
 ## Draw.io / Google link
 

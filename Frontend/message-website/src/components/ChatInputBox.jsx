@@ -1,39 +1,31 @@
-import { useRef, useEffect, useState } from "react";
-import { Client } from "@stomp/stompjs";
+import { useState } from "react";
+import { useSocket } from "./SocketContext";
 
-export default function ChatInputBox() {
-  
+export default function ChatInputBox({ username }) {
+
   const [text, setText] = useState(''); // text value starts as blank
-  const [isConnected, setIsConnected] = useState(false); // Our processing socket does not auto connect
-  const clientRef = useRef(null);
 
-  // UseEffect is called when the webpage is loaded
-  useEffect(() => {
-    const client = new Client({
-      brokerURL: 'ws://localhost:8080/ws',
-      reconnectDelay: 5000,
+  const { client, isConnected } = useSocket(); // load client
 
-      onConnect: () => {
-        setIsConnected(true);
-      },
-      onDisconnect: () => {
-        setIsConnected(false);
-      },
-    });
-
-    client.activate();
-    clientRef.current = client;
-    
-    return () => {
-      client.deactivate();
-    }
-  });
+  // function that sends username and text to the processor
   const handleSend = async (e) => {
     e.preventDefault();
 
-    clientRef.current.publish({
+    if (!isConnected) return;
+
+    // TEST
+    // console.log("Payload", JSON.stringify({ username: username.username.username, message: text, }));
+
+    // TODO: Send file to storage and get a url
+    // TODO: Send files urls to processor for mongodo
+
+    // Stomp client sending username and text
+    client.publish({
       destination: "/app/chat.send", // where does this go to in the controller
-      body: text,
+      body: JSON.stringify({
+        username: username,
+        message: text,
+      })
     });
     setText('');
   };
@@ -41,7 +33,7 @@ export default function ChatInputBox() {
   return (
     <div className="p-4 bg-neutral-800">
       {/* Use the form input element to send info to a database */}
-      <form onSubmit={handleSend} className="flex grow gap-[2px]">
+      <form onSubmit={handleSend} className="flex grow gap-0.5">
         {/* One-line textbox */}
         <input
           type="text"

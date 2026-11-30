@@ -14,13 +14,13 @@ It allows for multiple chats, with each message being time stamped.
 - Angel
 - William
 
-## Prototype method:
+## [Prototype method](prototype/UI-Mockups):
 
 Draw.io UI mockup.
 
 Draw.io [Architecture Diagram](https://drive.google.com/file/d/1J_NwIKpCV4IBwD2g4-Cz7kvxqWLrFpAt/view?usp=sharing)
 
-## Prototype UI-Mockup
+## Prototype UI-Mockup [
 
 Components: UI, including Login page, home page, chat page.
 

@@ -5,6 +5,7 @@
   - [WebSocket Controller](#websocket-controller)
   - [Message Class/Model](#message-class%2Fmodel)
   - [Message Repository](#message-repository)
+  - [Message Service](#message-service)
 
 ## WebSocket Config
 

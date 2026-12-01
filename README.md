@@ -4,8 +4,9 @@
 - [Messenger Pigeon](#messenger-pigeon)
   - [About](#about)
   - [Contributors](#contributors)
-  - [[Frontend UI Prototypes](prototype/UI-Mockups)](#frontend-ui-prototypesprototypeui-mockups)
-  - [[Frontend Implementation](#Frontend/message-website)](#frontend-implementationfrontendmessage-website)
+  - [Frontend UI Prototypes](#frontend-ui-prototypes)
+  - [Frontend Implementation](#frontend-implementation)
+  - [Processor Implementation](#processor-implementation)
 <!--toc:end-->
 
 ## About
@@ -24,8 +25,6 @@ It allows for multiple chats, with each message being time stamped.
 
 ## [Frontend UI Prototypes](prototype/UI-Mockups)
 
-Draw.io UI mockup.
-
-Draw.io [Architecture Diagram](https://drive.google.com/file/d/1J_NwIKpCV4IBwD2g4-Cz7kvxqWLrFpAt/view?usp=sharing)
-
 ## [Frontend Implementation](Frontend/message-website)
+
+## [Processor Implementation](messengerpidgeon/src/main/java/messengerpidgeon)

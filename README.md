@@ -7,6 +7,7 @@
   - [Frontend UI Prototypes](#frontend-ui-prototypes)
   - [Frontend Implementation](#frontend-implementation)
   - [Processor Implementation](#processor-implementation)
+  - [Database](#database)
 <!--toc:end-->
 
 ## About
@@ -28,3 +29,5 @@ It allows for multiple chats, with each message being time stamped.
 ## [Frontend Implementation](Frontend/message-website)
 
 ## [Processor Implementation](messengerpidgeon/src/main/java/messengerpidgeon)
+
+## [Database](Backend/public/Database.png)

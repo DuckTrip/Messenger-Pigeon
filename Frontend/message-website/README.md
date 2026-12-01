@@ -13,11 +13,13 @@ Currently, two official plugins are available:
 
 ## Components
 
+<!-- toc:start -->
 - [Components](#components)
   - [Chat Box](#chat-box)
   - [Chat Input Box](#chat-input-box)
   - [Contacts](#contacts)
   - [Message Feed](#message-feed)
+<!-- toc:end -->
 
 ### Chat Box
 

@@ -15,10 +15,6 @@ Currently, two official plugins are available:
 
 ### Chat Box
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
   ```jsx
   import ChatInputBox from "./ChatInputBox"
   import MessageFeed from "./MessageFeed";
@@ -40,10 +36,3 @@ Currently, two official plugins are available:
     )
   }
   ```
-
-</td>
-    <td width="50%" valign="top">
-      <img src="public/ChatBoxUI.png" alt="ChatBoxUI" width="100%"/>
-    </td>
-  </tr>
-</table>

@@ -12,40 +12,44 @@ import org.springframework.web.server.ResponseStatusException; // allows us to s
 
 import java.util.List; // a list that can store multiple message objects
 
-@RestController // tells springboot this class receives requests from websites and returns a response
-@RequestMapping("/api/messages") // sets our main URL for this controller, which is https://localhost:8080/api/messages
+@RestController // tells springboot this class receives requests from websites and returns a
+                // response
+@RequestMapping("/api/messages") // sets our main URL for this controller, which is
+                                 // https://localhost:8080/api/messages
 public class MessageController { // create message controller class
 
-    private final MessageService service; // stores message service this controller will use
+  private final MessageService service; // stores message service this controller will use
 
-    public MessageController(MessageService service) {
-        this.service = service;
-    } // constructor that receives a MessageService, provided by springboot
+  public MessageController(MessageService service) {
+    this.service = service;
+  } // constructor that receives a MessageService, provided by springboot
 
-    @GetMapping // tells springbooot run method when a get request happens
-    public List<Message> getMessages() {
-        return service.getAllMessages();
-    } // creates method that returns a list containing message objects
+  @GetMapping // tells springbooot run method when a get request happens
+  public List<Message> getMessages() {
+    return service.getAllMessages();
+  } // creates method that returns a list containing message objects
 
-    @PostMapping // tells springboot submit a new message when a post request happens
-    public Message sendMessage(
-            @RequestBody MessageRequest request) { // reads Json sent with with HTTP request, springboot converts Json into a messagerequest object
+  @PostMapping // tells springboot submit a new message when a post request happens
+  public Message sendMessage(
+      @RequestBody MessageRequest request) { // reads Json sent with with HTTP request, springboot converts Json into a
+                                             // messagerequest object
 
-        try { // try to process and save message
-            return service.saveMessage(
-                    request.username(), // takes username and message from request, sends to messageservice class, and springboot converts i nto json file
-                    request.message()
-            );
-        } catch (IllegalArgumentException e) { // catches an error using springboots IllegalArgumentException tool
-            throw new ResponseStatusException( // using more of springboots tool, thid portion sends HTTP error to the requestor saying the information was invalid, this is seen in the MessageService class
-                    HttpStatus.BAD_REQUEST,
-                    e.getMessage()
-            );
-        }
+    try { // try to process and save message
+      return service.saveMessage(
+          request.username(), // takes username and message from request, sends to messageservice class, and
+                              // springboot converts i nto json file
+          request.message());
+    } catch (IllegalArgumentException e) { // catches an error using springboots IllegalArgumentException tool
+      throw new ResponseStatusException( // using more of springboots tool, thid portion sends HTTP error to the
+                                         // requestor saying the information was invalid, this is seen in the
+                                         // MessageService class
+          HttpStatus.BAD_REQUEST,
+          e.getMessage());
     }
+  }
 
-    public record MessageRequest(
-            String username,
-            String message
-    ) {}
+  public record MessageRequest(
+      String username,
+      String message) {
+  }
 }

@@ -1,5 +1,13 @@
 # Messenger Pigeon
 
+<!--toc:start-->
+- [Messenger Pigeon](#messenger-pigeon)
+  - [About](#about)
+  - [Contributors](#contributors)
+  - [[Frontend UI Prototypes](prototype/UI-Mockups)](#frontend-ui-prototypesprototypeui-mockups)
+  - [[Frontend Implementation](#Frontend/message-website)](#frontend-implementationfrontendmessage-website)
+<!--toc:end-->
+
 ## About
 
 Messenger Pigeon is a communication app designed to allow users to
@@ -14,7 +22,7 @@ It allows for multiple chats, with each message being time stamped.
 - Angel
 - William
 
-## [Frontend UI Prototypes](prototype/UI-Mockups):
+## [Frontend UI Prototypes](prototype/UI-Mockups)
 
 Draw.io UI mockup.
 

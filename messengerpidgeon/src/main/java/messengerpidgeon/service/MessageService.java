@@ -43,4 +43,9 @@ public class MessageService {
   public List<Message> getAllMessages() { // method to get all messages from mongoDB
     return repository.findAll();
   }
+
+  public Message saveMessage(String username, String message) {
+    // Added to stop an error in MesssageController.java
+    throw new UnsupportedOperationException("Unimplemented method 'saveMessage'");
+  }
 }

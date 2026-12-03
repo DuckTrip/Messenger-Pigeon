@@ -12,7 +12,7 @@ export default function SocketProvider({ children }) {
   // connects client to Stomp
   useEffect(() => {
     const client = new Client({
-      brokerURL: 'ws://localhost:8080/ws',
+      brokerURL: import.meta.env.SPRINGBOOT_URL,
       reconnectDelay: 5000,
       onConnect: () => {
         setIsConnected(true);

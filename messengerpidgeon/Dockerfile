@@ -3,7 +3,7 @@
 FROM eclipse-temurin:21-jre-alpine AS build
 WORKDIR /app
 COPY . .
-RUN .mvnw clean package -DskipTests
+RUN ./mvnw clean package -DskipTests
 
 # Run the app made
 FROM eclipse-temurin:21-jre-alpine

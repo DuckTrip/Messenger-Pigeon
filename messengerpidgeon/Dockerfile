@@ -1,9 +1,9 @@
 # Start the image
 # Build jar and place it in app folder
-FROM maven:3.9-eclipse-temurin-21 AS build
+FROM eclipse-temurin:21-jre-alpine AS build
 WORKDIR /app
 COPY . .
-RUN mvn clean package -DskipTests
+RUN .mvnw clean package -DskipTests
 
 # Run the app made
 FROM eclipse-temurin:21-jre-alpine

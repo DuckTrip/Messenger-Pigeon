@@ -2,7 +2,7 @@
 # Build jar and place it in app folder
 FROM maven:3.9-eclipse-temurin-21 AS build
 WORKDIR /app
-COPY ..
+COPY . .
 RUN mvnw clean package
 
 # Run the app made

@@ -12,7 +12,7 @@ export default function SocketProvider({ children }) {
   // connects client to Stomp
   useEffect(() => {
     const client = new Client({
-      brokerURL: import.meta.env.SPRINGBOOT_URL,
+      brokerURL: import.meta.env.VITE_SPRINGBOOT_URL,
       reconnectDelay: 5000,
       onConnect: () => {
         setIsConnected(true);
